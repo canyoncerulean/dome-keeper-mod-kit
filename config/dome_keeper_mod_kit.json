@@ -1,0 +1,7 @@
+{
+  "package": "dome-keeper-mod-kit",
+  "target": "Dome Keeper",
+  "version": "v3.1.6",
+  "arch": "x86_64",
+  "salt": "18a474"
+}
