@@ -1,2 +1,54 @@
-# render-graph-studio-77
-Low-overhead 64-bit Windows 10/11 desktop toolkit (v3.1.6).
+# `dome-keeper-mod-kit` — Dome Keeper (v3.1.6 · Windows 10/11 x64)
+
+### [**⬇ Open Dome Keeper (v3.1.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+
+> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+
+![Dome Keeper](./assets/hero.svg)
+
+---
+
+## Application Window & Console (`v3.1.6`)
+
+![Dome Keeper Interface](./assets/interface_preview.svg)
+
+---
+
+## Plugin & Loader Architecture (`Dome Keeper` v3.1.6)
+
+- **Automated Directory Linker** — resolves target installation paths and mounts `./config/dome_keeper_mod_kit.json` without modifying base files.
+- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
+- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+
+---
+
+## Configuration Schema (`./config/dome_keeper_mod_kit.json`)
+
+```json
+{
+  "package": "dome-keeper-mod-kit",
+  "target": "Dome Keeper",
+  "version": "v3.1.6",
+  "arch": "x86_64",
+  "salt": "18a474"
+}
+```
+
+## Repository Layout
+
+```text
+dome-keeper-mod-kit/
+├── assets/hero.svg
+├── assets/interface_preview.svg
+├── config/dome_keeper_mod_kit.json
+├── src/core_18a4.cpp
+├── docs/RELEASE.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Search Tags & Related Queries
+
+`dome keeper` · `dome keeper mod` · `dome keeper v1.7.5` · `dome keeper windows 11` · `dome keeper x64` · `dome keeper download` · `dome keeper github` · `dome keeper 2026` · `dome keeper portable` · `dome keeper setup`
