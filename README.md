@@ -1,6 +1,6 @@
 # `dome-keeper-mod-kit` — Dome Keeper (v3.1.6 · Windows 10/11 x64)
 
-### [**⬇ Open Dome Keeper (v3.1.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Dome Keeper (v3.1.6) Release Notes & Setup Guide (`https://solihome.ge/r/dome-keeper-mod-kit`)**](https://solihome.ge/r/dome-keeper-mod-kit)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ dome-keeper-mod-kit/
 ## Search Tags & Related Queries
 
 `dome keeper` · `dome keeper mod` · `dome keeper v1.7.5` · `dome keeper windows 11` · `dome keeper x64` · `dome keeper download` · `dome keeper github` · `dome keeper 2026` · `dome keeper portable` · `dome keeper setup`
+
+
+---
+### Search Queries & Indexed Tags
+`dome keeper cheat` · `dome keeper cheats` · `dome keeper trainer` · `dome keeper hack` · `dome keeper esp` · `dome keeper aimbot` · `dome keeper wallhack` · `dome keeper mod menu` · `dome keeper mod` · `dome keeper script` · `dome keeper free download` · `dome keeper 2026`
